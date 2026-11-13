@@ -2,7 +2,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router';
 import ChatBox from './components/ChatBox';
 import Playground from './routes/Playground';
 
-const isDev = import.meta.env.DEV || import.meta.env.VITE_NODE_ENV === 'development';
+const isDev = import.meta.env.DEV || import.meta.env.NODE_ENV === 'development';
 
 const App = () => {
 
